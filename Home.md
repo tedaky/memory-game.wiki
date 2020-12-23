@@ -1,1 +1,1 @@
-Welcome to the memory-game wiki!
+Welcome to the Memory Game wiki!
